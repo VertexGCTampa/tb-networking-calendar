@@ -1,11 +1,11 @@
 {
- "built": "2026-11-28T10:58:54.119816+00:00",
- "total": 140,
+ "built": "2026-11-29T11:00:04.036996+00:00",
+ "total": 138,
  "sources": [
   {
    "name": "ABC Florida Gulf Coast",
    "type": "chambermaster",
-   "count": 18,
+   "count": 17,
    "state": "ok"
   },
   {
@@ -48,7 +48,7 @@
   {
    "name": "CREW Tampa Bay",
    "type": "crew",
-   "count": 24,
+   "count": 23,
    "state": "ok"
   },
   {

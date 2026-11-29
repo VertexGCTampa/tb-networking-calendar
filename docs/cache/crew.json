@@ -1,5 +1,5 @@
 {
- "saved": "2026-11-28T10:58:54.119816+00:00",
+ "saved": "2026-11-29T11:00:04.036996+00:00",
  "events": [
   {
    "org": "CREW",
@@ -64,17 +64,6 @@
    "all_day": false,
    "url": "https://cart2.crewnetwork.org/special-pages/event-registration?eventId=e2a60115-9640-4e7b-a9b6-bec605db31f3",
    "location": "Feather Sound Country Club, 2201 Feather Sound DR, Clearwater",
-   "source_id": "crew",
-   "recurring": false
-  },
-  {
-   "org": "CREW",
-   "title": "Go Golf Tee Off Social",
-   "start": "2026-10-29T17:00:00-04:00",
-   "end": "2026-10-29T19:00:00-04:00",
-   "all_day": false,
-   "url": "https://cart2.crewnetwork.org/special-pages/event-registration?eventId=4fb7be5d-d140-4627-9567-4fa51daeb80d",
-   "location": "Birdie Club, 3409 S. Dale Mabry Highway, Tampa",
    "source_id": "crew",
    "recurring": false
   },

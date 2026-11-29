@@ -1,5 +1,5 @@
 {
- "saved": "2026-11-28T10:58:54.119816+00:00",
+ "saved": "2026-11-29T11:00:04.036996+00:00",
  "events": [
   {
    "org": "ABC",
@@ -31,17 +31,6 @@
    "all_day": false,
    "url": "https://web.abcflgulf.org/events/Chili-Cook-Off-9183/details",
    "location": "Florida State Fairgrounds - Florida Center, 4800 US 301, Tampa",
-   "source_id": "abc",
-   "recurring": false
-  },
-  {
-   "org": "ABC",
-   "title": "Young Professionals - Halloween Costume Party",
-   "start": "2026-10-29T21:30:00+00:00",
-   "end": "2026-10-29T23:30:00+00:00",
-   "all_day": false,
-   "url": "https://web.abcflgulf.org/events/Young-Professionals-Halloween-Costume-Party-9197/details",
-   "location": "Spookeasy Lounge, 1909 N 15th St, Tampa",
    "source_id": "abc",
    "recurring": false
   },
