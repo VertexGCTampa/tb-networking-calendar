@@ -1,17 +1,6 @@
 {
- "saved": "2026-11-30T11:20:37.941470+00:00",
+ "saved": "2026-12-01T12:26:48.759001+00:00",
  "events": [
-  {
-   "org": "DBIA",
-   "title": "Gulf Coast Chapter Members Meeting",
-   "start": "2026-11-18T15:30:00-05:00",
-   "end": "2026-11-18T17:00:00-05:00",
-   "all_day": false,
-   "url": "https://www.fldbia.org/chapters.php",
-   "location": "Tampa Bay (check DBIA site for venue)",
-   "source_id": "dbia-monthly",
-   "recurring": true
-  },
   {
    "org": "DBIA",
    "title": "Gulf Coast Chapter Members Meeting",
@@ -127,6 +116,17 @@
    "title": "Gulf Coast Chapter Members Meeting",
    "start": "2027-10-20T15:30:00-04:00",
    "end": "2027-10-20T17:00:00-04:00",
+   "all_day": false,
+   "url": "https://www.fldbia.org/chapters.php",
+   "location": "Tampa Bay (check DBIA site for venue)",
+   "source_id": "dbia-monthly",
+   "recurring": true
+  },
+  {
+   "org": "DBIA",
+   "title": "Gulf Coast Chapter Members Meeting",
+   "start": "2027-11-17T15:30:00-05:00",
+   "end": "2027-11-17T17:00:00-05:00",
    "all_day": false,
    "url": "https://www.fldbia.org/chapters.php",
    "location": "Tampa Bay (check DBIA site for venue)",
