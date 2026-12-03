@@ -1,28 +1,6 @@
 {
- "saved": "2026-12-02T12:19:54.313899+00:00",
+ "saved": "2026-12-03T12:32:22.241119+00:00",
  "events": [
-  {
-   "org": "CFMA",
-   "title": "Holiday Networking Event - Construction Financial Management Association",
-   "start": "2026-12-01T15:30:00-05:00",
-   "end": null,
-   "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/holiday-networking-event-5-67-5067",
-   "location": "",
-   "source_id": "cfma",
-   "recurring": false
-  },
-  {
-   "org": "CFMA",
-   "title": "Winter Social at Top Golf - Construction Financial Management Association",
-   "start": "2026-12-01T16:30:00-05:00",
-   "end": null,
-   "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/winter-social-at-top-golf-5287",
-   "location": "",
-   "source_id": "cfma",
-   "recurring": false
-  },
   {
    "org": "CFMA",
    "title": "December Emerging Issues - Construction Financial Management Association",
@@ -47,11 +25,11 @@
   },
   {
    "org": "CFMA",
-   "title": "Building Intelligence - How AI is Transforming the Construction Industry - Construction Financial Management Association",
+   "title": "CFMA Cincinnati Private Equity in Construction - Construction Financial Management Association",
    "start": "2026-12-02T08:00:00-05:00",
    "end": null,
    "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/building-intelligence-how-ai-is-transforming-the-construction-industry-5438",
+   "url": "https://tampabay.cfma.org/events/details/cfma-cincinnati-private-equity-in-construction-5389",
    "location": "",
    "source_id": "cfma",
    "recurring": false
@@ -69,11 +47,11 @@
   },
   {
    "org": "CFMA",
-   "title": "CFMA Cincinnati Private Equity in Construction - Construction Financial Management Association",
+   "title": "Building Intelligence - How AI is Transforming the Construction Industry - Construction Financial Management Association",
    "start": "2026-12-02T08:00:00-05:00",
    "end": null,
    "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/cfma-cincinnati-private-equity-in-construction-5389",
+   "url": "https://tampabay.cfma.org/events/details/building-intelligence-how-ai-is-transforming-the-construction-industry-5438",
    "location": "",
    "source_id": "cfma",
    "recurring": false
@@ -146,22 +124,22 @@
   },
   {
    "org": "CFMA",
-   "title": "End of Year Planning, Service Project & Social - Construction Financial Management Association",
+   "title": "December Quarterly Meeting + Social - Construction Financial Management Association",
    "start": "2026-12-03T13:00:00-05:00",
    "end": null,
    "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/end-of-year-planning-service-project-and-social-5418",
+   "url": "https://tampabay.cfma.org/events/details/december-quarterly-meeting-and-social-4561",
    "location": "",
    "source_id": "cfma",
    "recurring": false
   },
   {
    "org": "CFMA",
-   "title": "December Quarterly Meeting + Social - Construction Financial Management Association",
+   "title": "End of Year Planning, Service Project & Social - Construction Financial Management Association",
    "start": "2026-12-03T13:00:00-05:00",
    "end": null,
    "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/december-quarterly-meeting-and-social-4561",
+   "url": "https://tampabay.cfma.org/events/details/end-of-year-planning-service-project-and-social-5418",
    "location": "",
    "source_id": "cfma",
    "recurring": false
@@ -217,6 +195,28 @@
    "end": null,
    "all_day": false,
    "url": "https://tampabay.cfma.org/events/details/general-member-meeting-and-toy-drive-5232",
+   "location": "",
+   "source_id": "cfma",
+   "recurring": false
+  },
+  {
+   "org": "CFMA",
+   "title": "Holiday Party - Construction Financial Management Association",
+   "start": "2026-12-03T17:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "url": "https://tampabay.cfma.org/events/details/holiday-party-5442",
+   "location": "",
+   "source_id": "cfma",
+   "recurring": false
+  },
+  {
+   "org": "CFMA",
+   "title": "Holiday Social - Construction Financial Management Association",
+   "start": "2026-12-03T17:30:00-05:00",
+   "end": null,
+   "all_day": false,
+   "url": "https://tampabay.cfma.org/events/details/holiday-social-5445",
    "location": "",
    "source_id": "cfma",
    "recurring": false
