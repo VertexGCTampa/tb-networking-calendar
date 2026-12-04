@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-03T12:32:22.241119+00:00",
+ "saved": "2026-12-04T11:11:37.989669+00:00",
  "events": [
   {
    "org": "DBIA",
@@ -31,6 +31,17 @@
    "all_day": false,
    "url": "",
    "location": "Tampa Bay Sporting Clays,10514 Ehren Cutoff Land O'Lakes, FL 34639",
+   "source_id": "dbia",
+   "recurring": false
+  },
+  {
+   "org": "DBIA",
+   "title": "Northeast Chapter DBIA Clay Shoot",
+   "start": "2027-10-21T15:30:00+00:00",
+   "end": "2027-10-21T21:00:00+00:00",
+   "all_day": false,
+   "url": "",
+   "location": "Jacksonville Clay Target Sports,12125 New Berlin Road Jacksonville, FL 32226",
    "source_id": "dbia",
    "recurring": false
   }

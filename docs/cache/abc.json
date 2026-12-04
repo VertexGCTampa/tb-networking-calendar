@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-02T12:19:54.313899+00:00",
+ "saved": "2026-12-04T11:11:37.989669+00:00",
  "events": [
   {
    "org": "ABC",
@@ -14,11 +14,11 @@
   },
   {
    "org": "ABC",
-   "title": "Holiday Social",
+   "title": "Holiday Social (Registration Closed)",
    "start": "2026-12-10T22:30:00+00:00",
    "end": "2026-12-11T00:30:00+00:00",
    "all_day": false,
-   "url": "https://web.abcflgulf.org/events/Holiday-Social-9182/details",
+   "url": "https://web.abcflgulf.org/events/Holiday-Social-Registration-Closed-9182/details",
    "location": "Whiskey Joe's, 7720 W Courtney Campbell Cswy, Tampa",
    "source_id": "abc",
    "recurring": false

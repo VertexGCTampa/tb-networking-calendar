@@ -1,83 +1,6 @@
 {
- "saved": "2026-12-03T12:32:22.241119+00:00",
+ "saved": "2026-12-04T11:11:37.989669+00:00",
  "events": [
-  {
-   "org": "CFMA",
-   "title": "December Emerging Issues - Construction Financial Management Association",
-   "start": "2026-12-02T07:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/december-emerging-issues-496-4960",
-   "location": "",
-   "source_id": "cfma",
-   "recurring": false
-  },
-  {
-   "org": "CFMA",
-   "title": "Triangle CFMA Half-Day CPE Event - Construction Financial Management Association",
-   "start": "2026-12-02T08:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/triangle-cfma-half-day-cpe-event-5291",
-   "location": "",
-   "source_id": "cfma",
-   "recurring": false
-  },
-  {
-   "org": "CFMA",
-   "title": "CFMA Cincinnati Private Equity in Construction - Construction Financial Management Association",
-   "start": "2026-12-02T08:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/cfma-cincinnati-private-equity-in-construction-5389",
-   "location": "",
-   "source_id": "cfma",
-   "recurring": false
-  },
-  {
-   "org": "CFMA",
-   "title": "December Board Meeting - Construction Financial Management Association",
-   "start": "2026-12-02T08:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/december-board-meeting-4947",
-   "location": "",
-   "source_id": "cfma",
-   "recurring": false
-  },
-  {
-   "org": "CFMA",
-   "title": "Building Intelligence - How AI is Transforming the Construction Industry - Construction Financial Management Association",
-   "start": "2026-12-02T08:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/building-intelligence-how-ai-is-transforming-the-construction-industry-5438",
-   "location": "",
-   "source_id": "cfma",
-   "recurring": false
-  },
-  {
-   "org": "CFMA",
-   "title": "Holiday Happy Hour - Construction Financial Management Association",
-   "start": "2026-12-02T16:30:00-05:00",
-   "end": null,
-   "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/holiday-happy-hour-5358",
-   "location": "",
-   "source_id": "cfma",
-   "recurring": false
-  },
-  {
-   "org": "CFMA",
-   "title": "CFMA San Francisco's Game Show Holiday Party - Construction Financial Management Association",
-   "start": "2026-12-02T17:30:00-05:00",
-   "end": null,
-   "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/cfma-san-franciscos-game-show-holiday-party-54-3-5403",
-   "location": "",
-   "source_id": "cfma",
-   "recurring": false
-  },
   {
    "org": "CFMA",
    "title": "Year-End Tax Planning for Contractors - Construction Financial Management Association",
@@ -217,6 +140,83 @@
    "end": null,
    "all_day": false,
    "url": "https://tampabay.cfma.org/events/details/holiday-social-5445",
+   "location": "",
+   "source_id": "cfma",
+   "recurring": false
+  },
+  {
+   "org": "CFMA",
+   "title": "Holiday Party - Construction Financial Management Association",
+   "start": "2026-12-03T18:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "url": "https://tampabay.cfma.org/events/details/holiday-party-4451",
+   "location": "",
+   "source_id": "cfma",
+   "recurring": false
+  },
+  {
+   "org": "CFMA",
+   "title": "Vista Software Demo - Construction Financial Management Association",
+   "start": "2026-12-04T09:30:00-05:00",
+   "end": null,
+   "all_day": false,
+   "url": "https://tampabay.cfma.org/events/details/vista-software-demo-5314",
+   "location": "",
+   "source_id": "cfma",
+   "recurring": false
+  },
+  {
+   "org": "CFMA",
+   "title": "2026 PIKES PEAK CFMA HOLIDAY PARTY - Construction Financial Management Association",
+   "start": "2026-12-08T16:30:00-05:00",
+   "end": null,
+   "all_day": false,
+   "url": "https://tampabay.cfma.org/events/details/2-26-pikes-peak-cfma-holiday-party-5443",
+   "location": "",
+   "source_id": "cfma",
+   "recurring": false
+  },
+  {
+   "org": "CFMA",
+   "title": "2026 CFMA NYC x NYCSA Holiday Party - Construction Financial Management Association",
+   "start": "2026-12-08T18:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "url": "https://tampabay.cfma.org/events/details/2-26-cfma-nyc-x-nycsa-holiday-party-5383",
+   "location": "",
+   "source_id": "cfma",
+   "recurring": false
+  },
+  {
+   "org": "CFMA",
+   "title": "Holiday Luncheon 2026 - Construction Financial Management Association",
+   "start": "2026-12-09T11:30:00-05:00",
+   "end": null,
+   "all_day": false,
+   "url": "https://tampabay.cfma.org/events/details/holiday-luncheon-2-26-52-5-5205",
+   "location": "",
+   "source_id": "cfma",
+   "recurring": false
+  },
+  {
+   "org": "CFMA",
+   "title": "Selecting & Presenting KPIs in Construction",
+   "start": "2026-12-09T15:00:00-05:00",
+   "end": "2026-12-09T17:00:00-05:00",
+   "all_day": false,
+   "url": "https://tampabay.cfma.org/events/details/live-event-selecting-and-presenting-kpis-in-construction-5353",
+   "location": "",
+   "source_id": "cfma",
+   "recurring": false
+  },
+  {
+   "org": "CFMA",
+   "title": "Live Event: Holiday Party at COLUMBUS INN - CFMA Delaware - Construction Financial Management Association",
+   "start": "2026-12-09T16:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "url": "https://tampabay.cfma.org/events/details/live-event-holiday-party-at-columbus-inn-cfma-delaware-4966",
    "location": "",
    "source_id": "cfma",
    "recurring": false

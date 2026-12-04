@@ -1,13 +1,12 @@
 {
- "built": "2026-12-03T12:32:22.241119+00:00",
- "total": 132,
+ "built": "2026-12-04T11:11:37.989669+00:00",
+ "total": 131,
  "sources": [
   {
    "name": "ABC Florida Gulf Coast",
    "type": "chambermaster",
    "count": 17,
-   "state": "cached",
-   "note": "HTTP 500 from https://web.abcflgulf.org/External/WCControls/V12/WebDeps/Calendar/xml/newCalendarXML.aspx - using events saved Dec 02"
+   "state": "ok"
   },
   {
    "name": "Tampa Bay Builders Association",
@@ -19,7 +18,7 @@
   {
    "name": "DBIA Florida - Gulf Coast Chapter",
    "type": "ics",
-   "count": 3,
+   "count": 4,
    "state": "ok"
   },
   {
@@ -74,7 +73,7 @@
   {
    "name": "BOMA Greater Tampa Bay",
    "type": "ics",
-   "count": 9,
+   "count": 8,
    "state": "ok"
   },
   {
