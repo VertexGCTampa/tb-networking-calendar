@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-04T11:11:37.989669+00:00",
+ "saved": "2026-12-05T11:05:37.890144+00:00",
  "events": [
   {
    "org": "ULI",
@@ -42,6 +42,17 @@
    "all_day": false,
    "url": "https://netforum.uli.org/eweb/DynamicPage.aspx?webcode=EventInfo&Reg_evt_key=DD63EC7F-2A91-4D2F-B481-316092FD64C6",
    "location": "ZOOM",
+   "source_id": "uli",
+   "recurring": false
+  },
+  {
+   "org": "ULI",
+   "title": "ULI Tampa Bay YLG - Fireside Chat with Bill Eshenbaugh",
+   "start": "2027-01-13T08:30:00-05:00",
+   "end": "2027-01-13T10:30:00-05:00",
+   "all_day": false,
+   "url": "https://netforum.uli.org/eweb/DynamicPage.aspx?webcode=EventInfo&Reg_evt_key=2909FC02-1EAF-4B81-85C0-85FFB04A5E15",
+   "location": "Stovall House, 4621 Bayshore Blvd, Tampa, FL, 33611",
    "source_id": "uli",
    "recurring": false
   },

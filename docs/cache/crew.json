@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-04T11:11:37.989669+00:00",
+ "saved": "2026-12-05T11:05:37.890144+00:00",
  "events": [
   {
    "org": "CREW",
@@ -174,17 +174,6 @@
    "all_day": false,
    "url": "https://cart2.crewnetwork.org/special-pages/event-registration?eventId=78d58424-8f57-4219-94f9-fa7d742dc5dc",
    "location": "Armature Works, 1910 N Ola Ave, Tampa",
-   "source_id": "crew",
-   "recurring": false
-  },
-  {
-   "org": "CREW",
-   "title": "Membership Appreciation Event",
-   "start": "2026-11-04T17:00:00-05:00",
-   "end": "2026-11-04T19:00:00-05:00",
-   "all_day": false,
-   "url": "https://cart2.crewnetwork.org/special-pages/event-registration?eventId=502c9755-a659-4367-b446-adff1ebb816e",
-   "location": "Empire & Co., 1000 N. Ashley Dr Suite 130, Tampa",
    "source_id": "crew",
    "recurring": false
   },
