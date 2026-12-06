@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-05T11:05:37.890144+00:00",
+ "saved": "2026-12-06T11:01:47.735371+00:00",
  "events": [
   {
    "org": "CREW",
@@ -9,17 +9,6 @@
    "all_day": false,
    "url": "https://cart2.crewnetwork.org/special-pages/event-registration?eventId=10886103-bd66-4681-a989-704074893984",
    "location": "Gensler, 1001 Water Street, Suite 200, Tampa",
-   "source_id": "crew",
-   "recurring": false
-  },
-  {
-   "org": "CREW",
-   "title": "Meet & Greet Coffee with CREW Tampa Bay",
-   "start": "2026-11-05T08:00:00-05:00",
-   "end": "2026-11-05T09:30:00-05:00",
-   "all_day": false,
-   "url": "https://cart2.crewnetwork.org/special-pages/event-registration?eventId=37c594ae-79eb-44f8-9492-bfb9d75061e1",
-   "location": "The Brothers Thomas Bespoke Cafe, 176 Carillon Parkway, St. Petersburg",
    "source_id": "crew",
    "recurring": false
   },

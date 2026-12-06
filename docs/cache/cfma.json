@@ -1,17 +1,6 @@
 {
- "saved": "2026-12-05T11:05:37.890144+00:00",
+ "saved": "2026-12-06T11:01:47.735371+00:00",
  "events": [
-  {
-   "org": "CFMA",
-   "title": "Vista Software Demo - Construction Financial Management Association",
-   "start": "2026-12-04T09:30:00-05:00",
-   "end": null,
-   "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/vista-software-demo-5314",
-   "location": "",
-   "source_id": "cfma",
-   "recurring": false
-  },
   {
    "org": "CFMA",
    "title": "2026 PIKES PEAK CFMA HOLIDAY PARTY - Construction Financial Management Association",
@@ -58,22 +47,22 @@
   },
   {
    "org": "CFMA",
-   "title": "2026 Winter Social Event - Construction Financial Management Association",
+   "title": "Live Event: Holiday Party at COLUMBUS INN - CFMA Delaware - Construction Financial Management Association",
    "start": "2026-12-09T16:00:00-05:00",
    "end": null,
    "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/2-26-winter-social-event-5449",
+   "url": "https://tampabay.cfma.org/events/details/live-event-holiday-party-at-columbus-inn-cfma-delaware-4966",
    "location": "",
    "source_id": "cfma",
    "recurring": false
   },
   {
    "org": "CFMA",
-   "title": "Live Event: Holiday Party at COLUMBUS INN - CFMA Delaware - Construction Financial Management Association",
+   "title": "2026 Winter Social Event - Construction Financial Management Association",
    "start": "2026-12-09T16:00:00-05:00",
    "end": null,
    "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/live-event-holiday-party-at-columbus-inn-cfma-delaware-4966",
+   "url": "https://tampabay.cfma.org/events/details/2-26-winter-social-event-5449",
    "location": "",
    "source_id": "cfma",
    "recurring": false
@@ -135,22 +124,22 @@
   },
   {
    "org": "CFMA",
-   "title": "2027 Economic Outlook & Financial Market Update - Construction Financial Management Association",
+   "title": "CFMA Colorado Holiday Party at Meow Wolf - Construction Financial Management Association",
    "start": "2026-12-10T12:00:00-05:00",
    "end": null,
    "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/2-27-economic-outlook-and-financial-market-update-5465",
+   "url": "https://tampabay.cfma.org/events/details/cfma-colorado-holiday-party-at-meow-wolf-5416",
    "location": "",
    "source_id": "cfma",
    "recurring": false
   },
   {
    "org": "CFMA",
-   "title": "CFMA Colorado Holiday Party at Meow Wolf - Construction Financial Management Association",
+   "title": "2027 Economic Outlook & Financial Market Update - Construction Financial Management Association",
    "start": "2026-12-10T12:00:00-05:00",
    "end": null,
    "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/cfma-colorado-holiday-party-at-meow-wolf-5416",
+   "url": "https://tampabay.cfma.org/events/details/2-27-economic-outlook-and-financial-market-update-5465",
    "location": "",
    "source_id": "cfma",
    "recurring": false
@@ -179,17 +168,6 @@
   },
   {
    "org": "CFMA",
-   "title": "Legal Seminar/Holiday Party Happy Hour - Construction Financial Management Association",
-   "start": "2026-12-10T16:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/legal-seminar-holiday-party-happy-hour-5395",
-   "location": "",
-   "source_id": "cfma",
-   "recurring": false
-  },
-  {
-   "org": "CFMA",
    "title": "Holiday Bowling & Toy Drive - Construction Financial Management Association",
    "start": "2026-12-10T16:00:00-05:00",
    "end": null,
@@ -201,11 +179,33 @@
   },
   {
    "org": "CFMA",
+   "title": "Legal Seminar/Holiday Party Happy Hour - Construction Financial Management Association",
+   "start": "2026-12-10T16:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "url": "https://tampabay.cfma.org/events/details/legal-seminar-holiday-party-happy-hour-5395",
+   "location": "",
+   "source_id": "cfma",
+   "recurring": false
+  },
+  {
+   "org": "CFMA",
    "title": "Holiday Social + Toy Drive - Construction Financial Management Association",
    "start": "2026-12-10T16:30:00-05:00",
    "end": null,
    "all_day": false,
    "url": "https://tampabay.cfma.org/events/details/holiday-social-and-toy-drive-5377",
+   "location": "",
+   "source_id": "cfma",
+   "recurring": false
+  },
+  {
+   "org": "CFMA",
+   "title": "Holiday Community Impact Event - Construction Financial Management Association",
+   "start": "2026-12-10T17:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "url": "https://tampabay.cfma.org/events/details/holiday-community-impact-event-4955",
    "location": "",
    "source_id": "cfma",
    "recurring": false
