@@ -1,6 +1,6 @@
 {
- "built": "2026-12-07T11:19:44.956001+00:00",
- "total": 131,
+ "built": "2026-12-08T11:11:13.132986+00:00",
+ "total": 134,
  "sources": [
   {
    "name": "ABC Florida Gulf Coast",
@@ -55,7 +55,7 @@
   {
    "name": "Bay Area Apartment Association",
    "type": "link_crawl",
-   "count": 4,
+   "count": 7,
    "state": "ok"
   },
   {

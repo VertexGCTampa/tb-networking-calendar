@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-07T11:19:44.956001+00:00",
+ "saved": "2026-12-08T11:11:13.132986+00:00",
  "events": [
   {
    "org": "BAAA",
@@ -41,6 +41,39 @@
    "end": "2027-04-14T20:00:00-04:00",
    "all_day": false,
    "url": "https://www.baaahq.org/events/2027-trade-show",
+   "location": "",
+   "source_id": "baaa",
+   "recurring": false
+  },
+  {
+   "org": "BAAA",
+   "title": "Westshore Community Walking Tour",
+   "start": "2027-01-28T10:00:00-05:00",
+   "end": "2027-01-28T13:00:00-05:00",
+   "all_day": false,
+   "url": "https://www.baaahq.org/events/westshore-walking-tour27",
+   "location": "",
+   "source_id": "baaa",
+   "recurring": false
+  },
+  {
+   "org": "BAAA",
+   "title": "Night at the Baseball Park",
+   "start": "2027-06-09T18:00:00-04:00",
+   "end": "2027-06-09T21:30:00-04:00",
+   "all_day": false,
+   "url": "https://www.baaahq.org/events/night-at-the-baseball-park",
+   "location": "",
+   "source_id": "baaa",
+   "recurring": false
+  },
+  {
+   "org": "BAAA",
+   "title": "Business Exchange",
+   "start": "2027-07-20",
+   "end": null,
+   "all_day": true,
+   "url": "https://www.baaahq.org/events/business-exchange27",
    "location": "",
    "source_id": "baaa",
    "recurring": false
