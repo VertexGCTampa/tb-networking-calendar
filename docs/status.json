@@ -1,11 +1,11 @@
 {
- "built": "2026-12-08T11:11:13.132986+00:00",
- "total": 134,
+ "built": "2026-12-09T11:51:47.883885+00:00",
+ "total": 141,
  "sources": [
   {
    "name": "ABC Florida Gulf Coast",
    "type": "chambermaster",
-   "count": 17,
+   "count": 18,
    "state": "ok"
   },
   {
@@ -55,13 +55,13 @@
   {
    "name": "Bay Area Apartment Association",
    "type": "link_crawl",
-   "count": 7,
+   "count": 12,
    "state": "ok"
   },
   {
    "name": "AIA Tampa Bay",
    "type": "squarespace",
-   "count": 11,
+   "count": 12,
    "state": "ok"
   },
   {
@@ -80,7 +80,8 @@
    "name": "Real Estate Investment Council Tampa Bay",
    "type": "link_crawl",
    "count": 1,
-   "state": "ok"
+   "state": "cached",
+   "note": "no upcoming events found (listing loaded, but no event links matched link_regex) - using events saved Dec 08"
   },
   {
    "name": "Manual entries (manual_events.yaml)",

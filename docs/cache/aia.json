@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-08T11:11:13.132986+00:00",
+ "saved": "2026-12-09T11:51:47.883885+00:00",
  "events": [
   {
    "org": "AIA",
@@ -64,6 +64,17 @@
    "all_day": false,
    "url": "https://www.aiatampabay.com/events-programs/florida-design-conference",
    "location": "Gainesville",
+   "source_id": "aia",
+   "recurring": false
+  },
+  {
+   "org": "AIA",
+   "title": "CREating Connections: Tampa Bay Lightning v. LA Kings",
+   "start": "2027-01-26T22:00:00.499000+00:00",
+   "end": "2027-01-27T01:30:00.499000+00:00",
+   "all_day": false,
+   "url": "https://www.aiatampabay.com/events-programs/creating-connections-tampa-bay-lightning-v-la-kings",
+   "location": "Benchmark International Arena | Michelob Ultra Sky Deck, 401 Channelside Drive, Tampa, Florida, 33602",
    "source_id": "aia",
    "recurring": false
   },

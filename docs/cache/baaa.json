@@ -1,17 +1,6 @@
 {
- "saved": "2026-12-08T11:11:13.132986+00:00",
+ "saved": "2026-12-09T11:51:47.883885+00:00",
  "events": [
-  {
-   "org": "BAAA",
-   "title": "Volunteer Day + Happy Hour",
-   "start": "2026-12-04T09:30:00-05:00",
-   "end": "2026-12-04T13:00:00-05:00",
-   "all_day": false,
-   "url": "https://www.baaahq.org/events/volunteer-day26",
-   "location": "",
-   "source_id": "baaa",
-   "recurring": false
-  },
   {
    "org": "BAAA",
    "title": "Maintenance Appreciation Night",
@@ -19,28 +8,6 @@
    "end": "2027-01-21T19:30:00-05:00",
    "all_day": false,
    "url": "https://www.baaahq.org/events/maintenance-appreciation-night-27",
-   "location": "",
-   "source_id": "baaa",
-   "recurring": false
-  },
-  {
-   "org": "BAAA",
-   "title": "'Spikes for Tykes' Volleyball Tournament",
-   "start": "2027-02-26T08:00:00-05:00",
-   "end": "2027-02-26T15:30:00-05:00",
-   "all_day": false,
-   "url": "https://www.baaahq.org/events/spikes-for-tykes-27",
-   "location": "",
-   "source_id": "baaa",
-   "recurring": false
-  },
-  {
-   "org": "BAAA",
-   "title": "2027 Trade Show",
-   "start": "2027-04-14T16:00:00-04:00",
-   "end": "2027-04-14T20:00:00-04:00",
-   "all_day": false,
-   "url": "https://www.baaahq.org/events/2027-trade-show",
    "location": "",
    "source_id": "baaa",
    "recurring": false
@@ -58,11 +25,33 @@
   },
   {
    "org": "BAAA",
-   "title": "Night at the Baseball Park",
-   "start": "2027-06-09T18:00:00-04:00",
-   "end": "2027-06-09T21:30:00-04:00",
+   "title": "'Spikes for Tykes' Volleyball Tournament",
+   "start": "2027-02-26T08:00:00-05:00",
+   "end": "2027-02-26T15:30:00-05:00",
    "all_day": false,
-   "url": "https://www.baaahq.org/events/night-at-the-baseball-park",
+   "url": "https://www.baaahq.org/events/spikes-for-tykes-27",
+   "location": "",
+   "source_id": "baaa",
+   "recurring": false
+  },
+  {
+   "org": "BAAA",
+   "title": "BAAA's Amazing Race for APAC",
+   "start": "2027-03-19T14:00:00-04:00",
+   "end": "2027-03-19T18:00:00-04:00",
+   "all_day": false,
+   "url": "https://www.baaahq.org/events/amazing-race27",
+   "location": "",
+   "source_id": "baaa",
+   "recurring": false
+  },
+  {
+   "org": "BAAA",
+   "title": "2027 Trade Show",
+   "start": "2027-04-14T16:00:00-04:00",
+   "end": "2027-04-14T20:00:00-04:00",
+   "all_day": false,
+   "url": "https://www.baaahq.org/events/2027-trade-show",
    "location": "",
    "source_id": "baaa",
    "recurring": false
@@ -74,6 +63,72 @@
    "end": null,
    "all_day": true,
    "url": "https://www.baaahq.org/events/business-exchange27",
+   "location": "",
+   "source_id": "baaa",
+   "recurring": false
+  },
+  {
+   "org": "BAAA",
+   "title": "Supplier Summit",
+   "start": "2027-08-25T08:00:00-04:00",
+   "end": "2027-08-25T14:00:00-04:00",
+   "all_day": false,
+   "url": "https://www.baaahq.org/events/supplier-summit27",
+   "location": "",
+   "source_id": "baaa",
+   "recurring": false
+  },
+  {
+   "org": "BAAA",
+   "title": "Haunted Horizons Halloween Cruise",
+   "start": "2027-10-14T17:30:00-04:00",
+   "end": "2027-10-14T20:00:00-04:00",
+   "all_day": false,
+   "url": "https://www.baaahq.org/events/haunted-horizons-cruise27",
+   "location": "",
+   "source_id": "baaa",
+   "recurring": false
+  },
+  {
+   "org": "BAAA",
+   "title": "2027 Gold Medallion Awards",
+   "start": "2027-11-12T17:00:00-05:00",
+   "end": "2027-11-12T21:00:00-05:00",
+   "all_day": false,
+   "url": "https://www.baaahq.org/events/2027-gold-medallion-awards",
+   "location": "",
+   "source_id": "baaa",
+   "recurring": false
+  },
+  {
+   "org": "BAAA",
+   "title": "Sarasota Community Walking Tour",
+   "start": "2027-12-03T10:00:00-05:00",
+   "end": "2027-12-03T13:00:00-05:00",
+   "all_day": false,
+   "url": "https://www.baaahq.org/events/sarasota-walking-tour27",
+   "location": "",
+   "source_id": "baaa",
+   "recurring": false
+  },
+  {
+   "org": "BAAA",
+   "title": "Community Service Work Day + Happy Hour",
+   "start": "2027-12-10T10:00:00-05:00",
+   "end": "2027-12-10T14:00:00-05:00",
+   "all_day": false,
+   "url": "https://www.baaahq.org/events/community-service-workday27",
+   "location": "",
+   "source_id": "baaa",
+   "recurring": false
+  },
+  {
+   "org": "BAAA",
+   "title": "Night at the Baseball Park",
+   "start": "2027-06-09T18:00:00-04:00",
+   "end": "2027-06-09T21:30:00-04:00",
+   "all_day": false,
+   "url": "https://www.baaahq.org/events/night-at-the-baseball-park",
    "location": "",
    "source_id": "baaa",
    "recurring": false
