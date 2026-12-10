@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-09T11:51:47.883885+00:00",
+ "saved": "2026-12-10T11:55:22.741450+00:00",
  "events": [
   {
    "org": "BOMA",
@@ -75,6 +75,50 @@
    "all_day": false,
    "url": "",
    "location": "Omni Barton Creek Resort & Spa,8212 Barton Club Drive Austin, Te 78735",
+   "source_id": "boma",
+   "recurring": false
+  },
+  {
+   "org": "BOMA",
+   "title": "Foundations of Real Estate Management - For ALL BOMA Members",
+   "start": "2027-03-04T13:00:00+00:00",
+   "end": "2027-03-04T22:00:00+00:00",
+   "all_day": false,
+   "url": "",
+   "location": "TBD, Tampa, FL 33607",
+   "source_id": "boma",
+   "recurring": false
+  },
+  {
+   "org": "BOMA",
+   "title": "Foundations of Real Estate Management - For ALL BOMA Members",
+   "start": "2027-03-11T13:00:00+00:00",
+   "end": "2027-03-11T22:00:00+00:00",
+   "all_day": false,
+   "url": "",
+   "location": "TBD, Tampa, FL 33607",
+   "source_id": "boma",
+   "recurring": false
+  },
+  {
+   "org": "BOMA",
+   "title": "Foundations of Real Estate Management - For ALL BOMA Members",
+   "start": "2027-03-18T12:00:00+00:00",
+   "end": "2027-03-18T21:00:00+00:00",
+   "all_day": false,
+   "url": "",
+   "location": "TBD, Tampa, FL 33607",
+   "source_id": "boma",
+   "recurring": false
+  },
+  {
+   "org": "BOMA",
+   "title": "Foundations of Real Estate Management - For ALL BOMA Members",
+   "start": "2027-03-25T12:00:00+00:00",
+   "end": "2027-03-25T21:00:00+00:00",
+   "all_day": false,
+   "url": "",
+   "location": "TBD, Tampa, FL 33607",
    "source_id": "boma",
    "recurring": false
   },

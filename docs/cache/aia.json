@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-09T11:51:47.883885+00:00",
+ "saved": "2026-12-10T11:55:22.741450+00:00",
  "events": [
   {
    "org": "AIA",
@@ -9,17 +9,6 @@
    "all_day": false,
    "url": "https://www.aiatampabay.com/events-programs/procrastinators",
    "location": "ZOOM",
-   "source_id": "aia",
-   "recurring": false
-  },
-  {
-   "org": "AIA",
-   "title": "USF OPEN HOUSE",
-   "start": "2026-12-09T23:00:00.874000+00:00",
-   "end": "2026-12-10T01:00:00.874000+00:00",
-   "all_day": false,
-   "url": "https://www.aiatampabay.com/events-programs/usf-fall-lectures-openhouse",
-   "location": "USF HMS Breezeway",
    "source_id": "aia",
    "recurring": false
   },
@@ -58,6 +47,28 @@
   },
   {
    "org": "AIA",
+   "title": "TAMPA BUILD EXPO",
+   "start": "2027-01-20T14:00:00.917000+00:00",
+   "end": "2027-01-22T02:00:00.917000+00:00",
+   "all_day": false,
+   "url": "https://www.aiatampabay.com/events-programs/build-expo",
+   "location": "Tampa Convention Center - West &amp; Central Halls, 333 South Franklin Street, Tampa, Florida, 33602",
+   "source_id": "aia",
+   "recurring": false
+  },
+  {
+   "org": "AIA",
+   "title": "Mentorship Program Check-In",
+   "start": "2027-01-21T22:30:00.245000+00:00",
+   "end": "2027-01-22T00:00:00.245000+00:00",
+   "all_day": false,
+   "url": "https://www.aiatampabay.com/events-programs/mentorship-checkin",
+   "location": "The Center for Architecture &amp; Design, Tampa Bay, 1208 North Howard Avenue, Tampa, Florida, 33607",
+   "source_id": "aia",
+   "recurring": false
+  },
+  {
+   "org": "AIA",
    "title": "Florida Design Conference",
    "start": "2027-01-22T22:00:00.738000+00:00",
    "end": "2027-01-25T01:00:00.738000+00:00",
@@ -80,6 +91,17 @@
   },
   {
    "org": "AIA",
+   "title": "Tampa Mayoral Candidate Forum",
+   "start": "2027-02-04T22:30:00.611000+00:00",
+   "end": "2027-02-05T01:00:00.611000+00:00",
+   "all_day": false,
+   "url": "https://www.aiatampabay.com/events-programs/tampa-mayoral-candidate-forum",
+   "location": "J.C. Newman Cigar Factory, 2701 North 16th Street, Tampa, Florida, 33605",
+   "source_id": "aia",
+   "recurring": false
+  },
+  {
+   "org": "AIA",
    "title": "Naples Symposium ~ 12 HSW CEU's",
    "start": "2027-02-18T14:00:00.479000+00:00",
    "end": "2027-02-20T01:00:00.479000+00:00",
@@ -91,11 +113,22 @@
   },
   {
    "org": "AIA",
-   "title": "AIA TB & CAD at Gasparilla Festival of the Arts!",
+   "title": "Career Fair at USF",
+   "start": "2027-02-19T14:00:00.564000+00:00",
+   "end": "2027-02-19T22:00:00.564000+00:00",
+   "all_day": false,
+   "url": "https://www.aiatampabay.com/events-programs/career-fair-at-usf",
+   "location": "Marshall Student Center | USF Tampa Campus, 4103 USF Cedar Circle, Tampa, Florida, 33620",
+   "source_id": "aia",
+   "recurring": false
+  },
+  {
+   "org": "AIA",
+   "title": "Gasparilla Festival of the Arts ~ Design Week",
    "start": "2027-03-06T14:00:00.313000+00:00",
    "end": "2027-03-07T22:00:00.313000+00:00",
    "all_day": false,
-   "url": "https://www.aiatampabay.com/events-programs/aia-tb-cad-at-gasparilla-festival-of-the-arts",
+   "url": "https://www.aiatampabay.com/events-programs/gfa27",
    "location": "Julian B. Lane Riverfront Park, 1001 North Boulevard, Tampa, Florida, 33606",
    "source_id": "aia",
    "recurring": false
@@ -130,6 +163,28 @@
    "all_day": false,
    "url": "https://www.aiatampabay.com/events-programs/tme2027",
    "location": "The Motor Enclave, 6500 Motor Enclave Way, Tampa, Florida, 33610",
+   "source_id": "aia",
+   "recurring": false
+  },
+  {
+   "org": "AIA",
+   "title": "Celebrate Design",
+   "start": "2027-11-04T21:00:00.051000+00:00",
+   "end": "2027-11-05T01:00:00.051000+00:00",
+   "all_day": false,
+   "url": "https://www.aiatampabay.com/events-programs/celebrate27",
+   "location": "",
+   "source_id": "aia",
+   "recurring": false
+  },
+  {
+   "org": "AIA",
+   "title": "13th Annual Meat, Eat, & Skeet Sporting Clays Tourney",
+   "start": "2027-12-10T16:30:00.695000+00:00",
+   "end": "2027-12-10T22:00:00.695000+00:00",
+   "all_day": false,
+   "url": "https://www.aiatampabay.com/events-programs/clays27",
+   "location": "Tampa Bay Sporting Clays, 10514 Ehren Cutoff, Land O&#39; Lakes, Florida, 34639",
    "source_id": "aia",
    "recurring": false
   }
