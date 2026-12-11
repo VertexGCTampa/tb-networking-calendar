@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-10T11:55:22.741450+00:00",
+ "saved": "2026-12-11T11:45:23.712385+00:00",
  "events": [
   {
    "org": "CREW",
@@ -140,7 +140,7 @@
    "end": "2027-02-17T18:00:00-05:00",
    "all_day": false,
    "url": "https://cart2.crewnetwork.org/special-pages/event-registration?eventId=2fdc4658-4df4-4f96-a058-d3511fc7264f",
-   "location": "Centre Club, 123 S West Shore Blvd, Tampa",
+   "location": "The Tampa Club, 101 E Kennedy Blvd, 42nd Floor, Tampa",
    "source_id": "crew",
    "recurring": false
   },
@@ -196,6 +196,17 @@
    "all_day": false,
    "url": "https://cart2.crewnetwork.org/special-pages/event-registration?eventId=66041240-b699-4a25-86ef-458090ea1042",
    "location": "Centro Asturiano de Tampa - Ballroom, 1913 N Nebraska Ave, Tampa",
+   "source_id": "crew",
+   "recurring": false
+  },
+  {
+   "org": "CREW",
+   "title": "River Resilience Cruise - Stories of Tampa",
+   "start": "2027-01-24T10:00:00-05:00",
+   "end": "2027-01-24T14:00:00-05:00",
+   "all_day": false,
+   "url": "https://cart2.crewnetwork.org/special-pages/event-registration?eventId=b16e899f-60f3-444e-ace7-934410b87489",
+   "location": "The Sail Pavilion, 333 S Franklin St, Tampa",
    "source_id": "crew",
    "recurring": false
   },

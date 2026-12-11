@@ -1,11 +1,11 @@
 {
- "built": "2026-12-10T11:55:22.741450+00:00",
- "total": 150,
+ "built": "2026-12-11T11:45:23.712385+00:00",
+ "total": 152,
  "sources": [
   {
    "name": "ABC Florida Gulf Coast",
    "type": "chambermaster",
-   "count": 18,
+   "count": 19,
    "state": "ok"
   },
   {
@@ -49,7 +49,7 @@
   {
    "name": "CREW Tampa Bay",
    "type": "crew",
-   "count": 21,
+   "count": 22,
    "state": "ok"
   },
   {
@@ -68,7 +68,8 @@
    "name": "AGC of Greater Florida",
    "type": "squarespace",
    "count": 1,
-   "state": "ok"
+   "state": "cached",
+   "note": "no upcoming events found - using events saved Dec 10"
   },
   {
    "name": "BOMA Greater Tampa Bay",
