@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-12T11:18:50.874251+00:00",
+ "saved": "2026-12-14T01:54:49.432174+00:00",
  "events": [
   {
    "org": "CREW",
@@ -152,17 +152,6 @@
    "all_day": false,
    "url": "https://cart2.crewnetwork.org/special-pages/event-registration?eventId=9759f71a-4a56-462e-a906-ca38613ae6d4",
    "location": "True Foods Kitchen, 3645 Midtown Drive, Tampa",
-   "source_id": "crew",
-   "recurring": false
-  },
-  {
-   "org": "CREW",
-   "title": "Excellence Awards GALA",
-   "start": "2026-11-12T17:30:00-05:00",
-   "end": "2026-11-12T22:00:00-05:00",
-   "all_day": false,
-   "url": "https://cart2.crewnetwork.org/special-pages/event-registration?eventId=78d58424-8f57-4219-94f9-fa7d742dc5dc",
-   "location": "Armature Works, 1910 N Ola Ave, Tampa",
    "source_id": "crew",
    "recurring": false
   },

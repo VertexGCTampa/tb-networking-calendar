@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-12T11:18:50.874251+00:00",
+ "saved": "2026-12-14T01:54:49.432174+00:00",
  "events": [
   {
    "org": "ABC",
@@ -25,45 +25,12 @@
   },
   {
    "org": "ABC",
-   "title": "Chili Cook-Off",
-   "start": "2026-11-12T22:30:00+00:00",
-   "end": "2026-11-13T00:30:00+00:00",
-   "all_day": false,
-   "url": "https://web.abcflgulf.org/events/Chili-Cook-Off-9183/details",
-   "location": "Florida State Fairgrounds - Florida Center, 4800 US 301, Tampa",
-   "source_id": "abc",
-   "recurring": false
-  },
-  {
-   "org": "ABC",
    "title": "Women in Construction - Holiday Brunch",
    "start": "2026-12-04T16:00:00+00:00",
    "end": "2026-12-04T18:00:00+00:00",
    "all_day": false,
    "url": "https://web.abcflgulf.org/events/Women-in-Construction-Holiday-Brunch-9203/details",
    "location": "Wulfaven Brewing Co., 10828 Perez Dr, Tampa",
-   "source_id": "abc",
-   "recurring": false
-  },
-  {
-   "org": "ABC",
-   "title": "YP Volunteer Opportunity - Feeding Tampa Bay",
-   "start": "2026-11-13T18:00:00+00:00",
-   "end": "2026-11-13T20:30:00+00:00",
-   "all_day": false,
-   "url": "https://web.abcflgulf.org/events/YP-Volunteer-Opportunity-Feeding-Tampa-Bay-9209/details",
-   "location": "Feeding Tampa Bay - Causeway Center, 3624 Causeway Blvd, Tampa",
-   "source_id": "abc",
-   "recurring": false
-  },
-  {
-   "org": "ABC",
-   "title": "Young Professionals Happy Hour (Benefiting Feeding Tampa Bay)",
-   "start": "2026-11-13T20:00:00+00:00",
-   "end": "2026-11-13T22:00:00+00:00",
-   "all_day": false,
-   "url": "https://web.abcflgulf.org/events/Young-Professionals-Happy-Hour-Benefiting-Feeding-Tampa-Bay-9214/details",
-   "location": "Coppertail Brewing Co., 2601 E 2nd Ave, Tampa",
    "source_id": "abc",
    "recurring": false
   },
