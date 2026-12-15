@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-14T01:54:49.432174+00:00",
+ "saved": "2026-12-15T07:40:32.548419+00:00",
  "events": [
   {
    "org": "ULI",
@@ -117,7 +117,7 @@
    "start": "2027-05-05T12:00:00-04:00",
    "end": "2027-05-07T13:00:00-04:00",
    "all_day": false,
-   "url": "https://florida.uli.org/",
+   "url": "https://netforum.uli.org/eweb/DynamicPage.aspx?webcode=EventInfo&Reg_evt_key=BFF0ECA5-1634-4843-8540-B5CDB5BC236B",
    "location": "The Hyatt Regency Jacksonville, 225 E Coastline Dr, Jacksonville, FL, 32202-5458",
    "source_id": "uli",
    "recurring": false
