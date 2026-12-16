@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-15T07:40:32.548419+00:00",
+ "saved": "2026-12-16T04:45:15.093819+00:00",
  "events": [
   {
    "org": "CREW",
@@ -42,6 +42,17 @@
    "all_day": false,
    "url": "https://cart2.crewnetwork.org/special-pages/event-registration?eventId=a3f9d279-3fae-4577-8273-21c98a31b88d",
    "location": "Feather Sound Country Club, 2201 Feather Sound DR, Clearwater",
+   "source_id": "crew",
+   "recurring": false
+  },
+  {
+   "org": "CREW",
+   "title": "Work Smarter Series: Meaning Mixer",
+   "start": "2027-02-22T16:00:00-05:00",
+   "end": "2027-02-22T18:00:00-05:00",
+   "all_day": false,
+   "url": "https://cart2.crewnetwork.org/special-pages/event-registration?eventId=90300e13-52d9-4e15-a8a9-1c202497fd54",
+   "location": "Baker Tilly, 100 South Ashley Drive, Tampa",
    "source_id": "crew",
    "recurring": false
   },
@@ -130,6 +141,17 @@
    "all_day": false,
    "url": "https://cart2.crewnetwork.org/special-pages/event-registration?eventId=aedddbab-7a71-48ad-a8c4-9e39689064c2",
    "location": "Hunter's Green Country Club, 18101 Longwater Run Dr, Tampa",
+   "source_id": "crew",
+   "recurring": false
+  },
+  {
+   "org": "CREW",
+   "title": "Excellence Awards Gala",
+   "start": "2027-11-10T17:30:00-05:00",
+   "end": "2027-11-10T22:00:00-05:00",
+   "all_day": false,
+   "url": "https://cart2.crewnetwork.org/special-pages/event-registration?eventId=8ca4c289-b7d6-4139-9825-42a9c290e723",
+   "location": "Armature Works, 1910 N Ola Ave, Tampa",
    "source_id": "crew",
    "recurring": false
   },
