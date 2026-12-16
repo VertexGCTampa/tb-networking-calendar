@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T04:45:15.093819+00:00",
+ "built": "2026-12-16T19:55:25.867653+00:00",
  "total": 144,
  "sources": [
   {
@@ -56,8 +56,7 @@
    "name": "Bay Area Apartment Association",
    "type": "link_crawl",
    "count": 12,
-   "state": "cached",
-   "note": "could not load any listing page (HTTP 403 from https://www.baaahq.org/events/signature-events) - using events saved Dec 15"
+   "state": "ok"
   },
   {
    "name": "AIA Tampa Bay",
