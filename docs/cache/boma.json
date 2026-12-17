@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-16T19:55:25.867653+00:00",
+ "saved": "2026-12-17T16:34:41.378320+00:00",
  "events": [
   {
    "org": "BOMA",
@@ -20,6 +20,17 @@
    "all_day": false,
    "url": "",
    "location": "Centre Club,Urban Center - 8th Floor of the Parking Garage Tampa, FL 33609",
+   "source_id": "boma",
+   "recurring": false
+  },
+  {
+   "org": "BOMA",
+   "title": "New Member Orientation",
+   "start": "2027-02-04T14:30:00+00:00",
+   "end": "2027-02-04T15:30:00+00:00",
+   "all_day": false,
+   "url": "",
+   "location": "MetWest,4010 W. Boy Scout Blvd., Suite 360 Tampa, FL 33607",
    "source_id": "boma",
    "recurring": false
   },

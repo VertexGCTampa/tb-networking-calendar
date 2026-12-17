@@ -1,39 +1,6 @@
 {
- "saved": "2026-12-16T19:55:25.867653+00:00",
+ "saved": "2026-12-17T16:34:41.378320+00:00",
  "events": [
-  {
-   "org": "CFMA",
-   "title": "CFMA Central Ohio Tax Update & Holiday Party - Construction Financial Management Association",
-   "start": "2026-12-15T11:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/cfma-central-ohio-tax-update-and-holiday-party-5331",
-   "location": "",
-   "source_id": "cfma",
-   "recurring": false
-  },
-  {
-   "org": "CFMA",
-   "title": "Employee Stock Ownership Plans (ESOPs): Succession Planning & Ownership Transition in Construction - Construction Financial Management Association",
-   "start": "2026-12-15T12:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/employee-stock-ownership-plans-esops-succession-planning-and-ownership-transition-in-const-5482",
-   "location": "",
-   "source_id": "cfma",
-   "recurring": false
-  },
-  {
-   "org": "CFMA",
-   "title": "Holiday Happy Hour - Construction Financial Management Association",
-   "start": "2026-12-15T16:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/holiday-happy-hour-5016",
-   "location": "",
-   "source_id": "cfma",
-   "recurring": false
-  },
   {
    "org": "CFMA",
    "title": "Mental Wellness and Suicide Awareness Roundtable - Construction Financial Management Association",
@@ -69,22 +36,22 @@
   },
   {
    "org": "CFMA",
-   "title": "Holiday Coffee & Connect - Construction Financial Management Association",
+   "title": "Tax Update - Construction Financial Management Association",
    "start": "2026-12-17T07:30:00-05:00",
    "end": null,
    "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/holiday-coffee-and-connect-5254",
+   "url": "https://tampabay.cfma.org/events/details/tax-update-5415",
    "location": "",
    "source_id": "cfma",
    "recurring": false
   },
   {
    "org": "CFMA",
-   "title": "Tax Update - Construction Financial Management Association",
+   "title": "Holiday Coffee & Connect - Construction Financial Management Association",
    "start": "2026-12-17T07:30:00-05:00",
    "end": null,
    "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/tax-update-5415",
+   "url": "https://tampabay.cfma.org/events/details/holiday-coffee-and-connect-5254",
    "location": "",
    "source_id": "cfma",
    "recurring": false
@@ -135,17 +102,6 @@
   },
   {
    "org": "CFMA",
-   "title": "Gold Yearly Sponsorship - $2000 - Construction Financial Management Association",
-   "start": "2026-12-31T07:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/gold-yearly-sponsorship-2-2790",
-   "location": "",
-   "source_id": "cfma",
-   "recurring": false
-  },
-  {
-   "org": "CFMA",
    "title": "Platinum Yearly Sponsorship - $3000 - Construction Financial Management Association",
    "start": "2026-12-31T07:00:00-05:00",
    "end": null,
@@ -190,6 +146,17 @@
   },
   {
    "org": "CFMA",
+   "title": "Gold Yearly Sponsorship - $2000 - Construction Financial Management Association",
+   "start": "2026-12-31T07:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "url": "https://tampabay.cfma.org/events/details/gold-yearly-sponsorship-2-2790",
+   "location": "",
+   "source_id": "cfma",
+   "recurring": false
+  },
+  {
+   "org": "CFMA",
    "title": "January Board Meeting - Construction Financial Management Association",
    "start": "2027-01-05T16:00:00-05:00",
    "end": null,
@@ -217,6 +184,39 @@
    "end": null,
    "all_day": false,
    "url": "https://tampabay.cfma.org/events/details/state-of-the-chapter-5485",
+   "location": "",
+   "source_id": "cfma",
+   "recurring": false
+  },
+  {
+   "org": "CFMA",
+   "title": "CFMA Philadelphia Holiday Party - Construction Financial Management Association",
+   "start": "2027-01-07T17:30:00-05:00",
+   "end": null,
+   "all_day": false,
+   "url": "https://tampabay.cfma.org/events/details/cfma-philadelphia-holiday-party-5472",
+   "location": "",
+   "source_id": "cfma",
+   "recurring": false
+  },
+  {
+   "org": "CFMA",
+   "title": "Holiday Chef's Table Social - Construction Financial Management Association",
+   "start": "2027-01-08T17:30:00-05:00",
+   "end": null,
+   "all_day": false,
+   "url": "https://tampabay.cfma.org/events/details/holiday-chefs-table-social-5477",
+   "location": "",
+   "source_id": "cfma",
+   "recurring": false
+  },
+  {
+   "org": "CFMA",
+   "title": "2027 Construction Tax Update Presented by Citrin Cooperman - Construction Financial Management Association",
+   "start": "2027-01-12T08:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "url": "https://tampabay.cfma.org/events/details/2-27-construction-tax-update-presented-by-citrin-cooperman-5466",
    "location": "",
    "source_id": "cfma",
    "recurring": false

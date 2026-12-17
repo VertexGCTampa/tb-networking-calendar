@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-16T19:55:25.867653+00:00",
+ "saved": "2026-12-17T16:34:41.378320+00:00",
  "events": [
   {
    "org": "ABC",
@@ -174,6 +174,17 @@
    "all_day": false,
    "url": "https://web.abcflgulf.org/events/Women-in-Construction-Appreciation-Breakfast-9240/details",
    "location": "Willa's, 1700 W Fig Street, Tampa",
+   "source_id": "abc",
+   "recurring": false
+  },
+  {
+   "org": "ABC",
+   "title": "Membership Appreciation Night",
+   "start": "2027-02-11T22:30:00+00:00",
+   "end": "2027-02-12T00:30:00+00:00",
+   "all_day": false,
+   "url": "https://web.abcflgulf.org/events/Membership-Appreciation-Night-9241/details",
+   "location": "Ricks on the River, 2305 N Willow Ave, Tampa",
    "source_id": "abc",
    "recurring": false
   }
