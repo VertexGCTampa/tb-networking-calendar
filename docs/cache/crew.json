@@ -1,17 +1,6 @@
 {
- "saved": "2026-12-17T16:34:41.378320+00:00",
+ "saved": "2026-12-18T16:14:47.384025+00:00",
  "events": [
-  {
-   "org": "CREW",
-   "title": "Book Club",
-   "start": "2026-11-17T16:30:00-05:00",
-   "end": "2026-11-17T18:30:00-05:00",
-   "all_day": false,
-   "url": "https://cart2.crewnetwork.org/special-pages/event-registration?eventId=3bd5c9ea-5b77-42ac-8036-e948a01801d9",
-   "location": "Choate Construction - Tampa, 1511 N. Westshore Blvd, Suite 600, Tampa",
-   "source_id": "crew",
-   "recurring": false
-  },
   {
    "org": "CREW",
    "title": "Cold Air, Hot Coffee, Warm Connections",
@@ -64,6 +53,17 @@
    "all_day": false,
    "url": "https://cart2.crewnetwork.org/special-pages/event-registration?eventId=9f64e115-211f-4a43-b6d3-e3311111d8d1",
    "location": "Feather Sound Country Club, 2201 Feather Sound DR, Clearwater",
+   "source_id": "crew",
+   "recurring": false
+  },
+  {
+   "org": "CREW",
+   "title": "18th Annual Economic Summit",
+   "start": "2027-06-07T11:30:00-04:00",
+   "end": "2027-06-07T14:00:00-04:00",
+   "all_day": false,
+   "url": "https://cart2.crewnetwork.org/special-pages/event-registration?eventId=d37379bc-eec5-4258-a95b-e68c8f0008e1",
+   "location": "Tampa Marriott Water Street, 505 Water St, Tampa",
    "source_id": "crew",
    "recurring": false
   },

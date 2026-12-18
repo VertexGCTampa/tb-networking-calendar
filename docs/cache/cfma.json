@@ -1,39 +1,6 @@
 {
- "saved": "2026-12-17T16:34:41.378320+00:00",
+ "saved": "2026-12-18T16:14:47.384025+00:00",
  "events": [
-  {
-   "org": "CFMA",
-   "title": "Mental Wellness and Suicide Awareness Roundtable - Construction Financial Management Association",
-   "start": "2026-12-16T11:30:00-05:00",
-   "end": null,
-   "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/mental-wellness-and-suicide-awareness-roundtable-5461",
-   "location": "",
-   "source_id": "cfma",
-   "recurring": false
-  },
-  {
-   "org": "CFMA",
-   "title": "Tampa CFMA Holiday Party & Bourbon Tasting - Construction Financial Management Association",
-   "start": "2026-12-16T16:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/tampa-cfma-holiday-party-and-bourbon-tasting-5484",
-   "location": "",
-   "source_id": "cfma",
-   "recurring": false
-  },
-  {
-   "org": "CFMA",
-   "title": "CFMA Night @ JMU Men's Basketball Game - Thanks to Atlantic Union Bank - Construction Financial Management Association",
-   "start": "2026-12-16T18:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/cfma-night-jmu-mens-basketball-game-thanks-to-atlantic-union-bank-5454",
-   "location": "",
-   "source_id": "cfma",
-   "recurring": false
-  },
   {
    "org": "CFMA",
    "title": "Tax Update - Construction Financial Management Association",
@@ -102,11 +69,11 @@
   },
   {
    "org": "CFMA",
-   "title": "Platinum Yearly Sponsorship - $3000 - Construction Financial Management Association",
+   "title": "Gold Yearly Sponsorship - $2000 - Construction Financial Management Association",
    "start": "2026-12-31T07:00:00-05:00",
    "end": null,
    "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/platinum-yearly-sponsorship-3-2068",
+   "url": "https://tampabay.cfma.org/events/details/gold-yearly-sponsorship-2-2790",
    "location": "",
    "source_id": "cfma",
    "recurring": false
@@ -146,11 +113,11 @@
   },
   {
    "org": "CFMA",
-   "title": "Gold Yearly Sponsorship - $2000 - Construction Financial Management Association",
+   "title": "Platinum Yearly Sponsorship - $3000 - Construction Financial Management Association",
    "start": "2026-12-31T07:00:00-05:00",
    "end": null,
    "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/gold-yearly-sponsorship-2-2790",
+   "url": "https://tampabay.cfma.org/events/details/platinum-yearly-sponsorship-3-2068",
    "location": "",
    "source_id": "cfma",
    "recurring": false
@@ -173,6 +140,17 @@
    "end": "2027-01-07T17:00:00-05:00",
    "all_day": false,
    "url": "https://tampabay.cfma.org/events/details/live-event-36-view-of-your-wip-schedule-5444",
+   "location": "",
+   "source_id": "cfma",
+   "recurring": false
+  },
+  {
+   "org": "CFMA",
+   "title": "CFMA Kansas City 2027 Kick Off - Construction Financial Management Association",
+   "start": "2027-01-06T16:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "url": "https://tampabay.cfma.org/events/details/cfma-kansas-city-2-27-kick-off-55-5-5505",
    "location": "",
    "source_id": "cfma",
    "recurring": false
@@ -217,6 +195,39 @@
    "end": null,
    "all_day": false,
    "url": "https://tampabay.cfma.org/events/details/2-27-construction-tax-update-presented-by-citrin-cooperman-5466",
+   "location": "",
+   "source_id": "cfma",
+   "recurring": false
+  },
+  {
+   "org": "CFMA",
+   "title": "Risk Transfer & Additional Insured Status \u2013 Who is Responsible & Who Ultimately Pays - Construction Financial Management Association",
+   "start": "2027-01-12T08:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "url": "https://tampabay.cfma.org/events/details/risk-transfer-and-additional-insured-status-who-is-responsible-and-who-ultimately-pays-549-5490",
+   "location": "",
+   "source_id": "cfma",
+   "recurring": false
+  },
+  {
+   "org": "CFMA",
+   "title": "WSI 2027: What's Changing and What It Means for Your Bottom Line - Construction Financial Management Association",
+   "start": "2027-01-12T14:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "url": "https://tampabay.cfma.org/events/details/wsi-2-27-whats-changing-and-what-it-means-for-your-bottom-line-5441",
+   "location": "",
+   "source_id": "cfma",
+   "recurring": false
+  },
+  {
+   "org": "CFMA",
+   "title": "Tampa CFMA Holiday Party & Bourbon Tasting - Construction Financial Management Association",
+   "start": "2026-12-16T16:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "url": "https://tampabay.cfma.org/events/details/tampa-cfma-holiday-party-and-bourbon-tasting-5484",
    "location": "",
    "source_id": "cfma",
    "recurring": false
