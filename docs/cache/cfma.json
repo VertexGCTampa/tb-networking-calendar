@@ -1,72 +1,6 @@
 {
- "saved": "2026-12-18T16:14:47.384025+00:00",
+ "saved": "2026-12-19T15:28:18.684786+00:00",
  "events": [
-  {
-   "org": "CFMA",
-   "title": "Tax Update - Construction Financial Management Association",
-   "start": "2026-12-17T07:30:00-05:00",
-   "end": null,
-   "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/tax-update-5415",
-   "location": "",
-   "source_id": "cfma",
-   "recurring": false
-  },
-  {
-   "org": "CFMA",
-   "title": "Holiday Coffee & Connect - Construction Financial Management Association",
-   "start": "2026-12-17T07:30:00-05:00",
-   "end": null,
-   "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/holiday-coffee-and-connect-5254",
-   "location": "",
-   "source_id": "cfma",
-   "recurring": false
-  },
-  {
-   "org": "CFMA",
-   "title": "CFMA Milwaukee Mini Conference - Construction Financial Management Association",
-   "start": "2026-12-17T09:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/cfma-milwaukee-mini-conference-5423",
-   "location": "",
-   "source_id": "cfma",
-   "recurring": false
-  },
-  {
-   "org": "CFMA",
-   "title": "Emerging Issues General Member Roundtable - The Risk Management Playbook - Construction Financial Management Association",
-   "start": "2026-12-17T12:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/emerging-issues-general-member-roundtable-the-risk-management-playbook-5458",
-   "location": "",
-   "source_id": "cfma",
-   "recurring": false
-  },
-  {
-   "org": "CFMA",
-   "title": "December Social - Construction Financial Management Association",
-   "start": "2026-12-17T16:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/december-social-5459",
-   "location": "",
-   "source_id": "cfma",
-   "recurring": false
-  },
-  {
-   "org": "CFMA",
-   "title": "CFMA Philadelphia Trivia Night - Construction Financial Management Association",
-   "start": "2026-12-17T17:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/cfma-philadelphia-trivia-night-5457",
-   "location": "",
-   "source_id": "cfma",
-   "recurring": false
-  },
   {
    "org": "CFMA",
    "title": "Gold Yearly Sponsorship - $2000 - Construction Financial Management Association",
@@ -80,11 +14,11 @@
   },
   {
    "org": "CFMA",
-   "title": "2026-2027 Premier Sponsorship Opportunities - Construction Financial Management Association",
+   "title": "Silver Yearly Sponsorship - $1000 - Construction Financial Management Association",
    "start": "2026-12-31T07:00:00-05:00",
    "end": null,
    "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/2-26-2-27-premier-sponsorship-opportunities-4375",
+   "url": "https://tampabay.cfma.org/events/details/silver-yearly-sponsorship-1-2791",
    "location": "",
    "source_id": "cfma",
    "recurring": false
@@ -102,11 +36,11 @@
   },
   {
    "org": "CFMA",
-   "title": "Silver Yearly Sponsorship - $1000 - Construction Financial Management Association",
+   "title": "2026-2027 Premier Sponsorship Opportunities - Construction Financial Management Association",
    "start": "2026-12-31T07:00:00-05:00",
    "end": null,
    "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/silver-yearly-sponsorship-1-2791",
+   "url": "https://tampabay.cfma.org/events/details/2-26-2-27-premier-sponsorship-opportunities-4375",
    "location": "",
    "source_id": "cfma",
    "recurring": false
@@ -217,6 +151,72 @@
    "end": null,
    "all_day": false,
    "url": "https://tampabay.cfma.org/events/details/wsi-2-27-whats-changing-and-what-it-means-for-your-bottom-line-5441",
+   "location": "",
+   "source_id": "cfma",
+   "recurring": false
+  },
+  {
+   "org": "CFMA",
+   "title": "Exit Strategy: Begin with Where you Want to End - Construction Financial Management Association",
+   "start": "2027-01-12T15:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "url": "https://tampabay.cfma.org/events/details/exit-strategy-begin-with-where-you-want-to-end-548-5480",
+   "location": "",
+   "source_id": "cfma",
+   "recurring": false
+  },
+  {
+   "org": "CFMA",
+   "title": "Triangle CFMA January Social at Crooked Hammock Brewery - Construction Financial Management Association",
+   "start": "2027-01-12T16:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "url": "https://tampabay.cfma.org/events/details/triangle-cfma-january-social-at-crooked-hammock-brewery-5492",
+   "location": "",
+   "source_id": "cfma",
+   "recurring": false
+  },
+  {
+   "org": "CFMA",
+   "title": "Webinar: Create a Unified Data & Analytics Platform From Existing Accounting or ERP Data - Construction Financial Management Association",
+   "start": "2027-01-13T15:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "url": "https://tampabay.cfma.org/events/details/webinar-create-a-unified-data-and-analytics-platform-from-existing-accounting-or-erp-data--5493",
+   "location": "",
+   "source_id": "cfma",
+   "recurring": false
+  },
+  {
+   "org": "CFMA",
+   "title": "Live Event: 2027 Economic Update - Learn the Key Impacts for the Construction Industry - Construction Financial Management Association",
+   "start": "2027-01-13T16:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "url": "https://tampabay.cfma.org/events/details/live-event-2-27-economic-update-learn-the-key-impacts-for-the-construction-industry-5197",
+   "location": "",
+   "source_id": "cfma",
+   "recurring": false
+  },
+  {
+   "org": "CFMA",
+   "title": "Corporate Challenge Event: Trivia! - Construction Financial Management Association",
+   "start": "2027-01-13T16:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "url": "https://tampabay.cfma.org/events/details/corporate-challenge-event-trivia-5455",
+   "location": "",
+   "source_id": "cfma",
+   "recurring": false
+  },
+  {
+   "org": "CFMA",
+   "title": "Captives Webinar - Construction Financial Management Association",
+   "start": "2027-01-14T07:30:00-05:00",
+   "end": null,
+   "all_day": false,
+   "url": "https://tampabay.cfma.org/events/details/captives-webinar-5119",
    "location": "",
    "source_id": "cfma",
    "recurring": false

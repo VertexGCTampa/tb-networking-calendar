@@ -1,5 +1,5 @@
 {
- "saved": "2026-12-18T16:14:47.384025+00:00",
+ "saved": "2026-12-19T15:28:18.684786+00:00",
  "events": [
   {
    "org": "CREW",
@@ -108,17 +108,6 @@
    "all_day": false,
    "url": "https://cart2.crewnetwork.org/special-pages/event-registration?eventId=2682e20a-12d7-42e6-bca8-984c332dc8f3",
    "location": "Feather Sound Country Club, 2201 Feather Sound DR, Clearwater",
-   "source_id": "crew",
-   "recurring": false
-  },
-  {
-   "org": "CREW",
-   "title": "Work Smarter Series: The Art of Being Wildly Magnetic",
-   "start": "2026-11-18T16:00:00-05:00",
-   "end": "2026-11-18T18:00:00-05:00",
-   "all_day": false,
-   "url": "https://cart2.crewnetwork.org/special-pages/event-registration?eventId=9a7c2441-58f4-47b3-b5df-f08d67ce31f4",
-   "location": "Baker Tilly, 100 South Ashley Drive, Tampa",
    "source_id": "crew",
    "recurring": false
   },
@@ -240,6 +229,17 @@
    "all_day": false,
    "url": "https://cart2.crewnetwork.org/special-pages/event-registration?eventId=07ce4dea-951c-4e3a-939d-4e6eab7ded1a",
    "location": "Maru Rooftop Nikkei, 2909 W Bay to Bay, Suite A-600, Tampa",
+   "source_id": "crew",
+   "recurring": false
+  },
+  {
+   "org": "CREW",
+   "title": "CREating Connections: Tampa Bay Lightning Game & Networking",
+   "start": "2027-01-26T17:00:00-05:00",
+   "end": "2027-01-26T22:00:00-05:00",
+   "all_day": false,
+   "url": "https://cart2.crewnetwork.org/special-pages/event-registration?eventId=924dff02-963e-4491-bd90-9b19e1ae3190",
+   "location": "Benchmark International Arena, 401 Channelside Drive, Tampa",
    "source_id": "crew",
    "recurring": false
   }
