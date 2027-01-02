@@ -1,61 +1,6 @@
 {
- "saved": "2027-01-01T18:12:30.885803+00:00",
+ "saved": "2027-01-02T16:54:43.947028+00:00",
  "events": [
-  {
-   "org": "CFMA",
-   "title": "Gold Yearly Sponsorship - $2000 - Construction Financial Management Association",
-   "start": "2026-12-31T07:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/gold-yearly-sponsorship-2-2790",
-   "location": "",
-   "source_id": "cfma",
-   "recurring": false
-  },
-  {
-   "org": "CFMA",
-   "title": "Silver Yearly Sponsorship - $1000 - Construction Financial Management Association",
-   "start": "2026-12-31T07:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/silver-yearly-sponsorship-1-2791",
-   "location": "",
-   "source_id": "cfma",
-   "recurring": false
-  },
-  {
-   "org": "CFMA",
-   "title": "Bronze Yearly Sponsorship - $500 - Construction Financial Management Association",
-   "start": "2026-12-31T07:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/bronze-yearly-sponsorship-5-2792",
-   "location": "",
-   "source_id": "cfma",
-   "recurring": false
-  },
-  {
-   "org": "CFMA",
-   "title": "2026-2027 Premier Sponsorship Opportunities - Construction Financial Management Association",
-   "start": "2026-12-31T07:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/2-26-2-27-premier-sponsorship-opportunities-4375",
-   "location": "",
-   "source_id": "cfma",
-   "recurring": false
-  },
-  {
-   "org": "CFMA",
-   "title": "Platinum Yearly Sponsorship - $3000 - Construction Financial Management Association",
-   "start": "2026-12-31T07:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "url": "https://tampabay.cfma.org/events/details/platinum-yearly-sponsorship-3-2068",
-   "location": "",
-   "source_id": "cfma",
-   "recurring": false
-  },
   {
    "org": "CFMA",
    "title": "January Board Meeting - Construction Financial Management Association",
@@ -217,6 +162,61 @@
    "end": null,
    "all_day": false,
    "url": "https://tampabay.cfma.org/events/details/webinar-create-a-unified-data-and-analytics-platform-from-existing-accounting-or-erp-data--5493",
+   "location": "",
+   "source_id": "cfma",
+   "recurring": false
+  },
+  {
+   "org": "CFMA",
+   "title": "Corporate Challenge Event: Trivia! - Construction Financial Management Association",
+   "start": "2027-01-13T16:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "url": "https://tampabay.cfma.org/events/details/corporate-challenge-event-trivia-5455",
+   "location": "",
+   "source_id": "cfma",
+   "recurring": false
+  },
+  {
+   "org": "CFMA",
+   "title": "Live Event: 2027 Economic Update - Learn the Key Impacts for the Construction Industry - Construction Financial Management Association",
+   "start": "2027-01-13T16:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "url": "https://tampabay.cfma.org/events/details/live-event-2-27-economic-update-learn-the-key-impacts-for-the-construction-industry-5197",
+   "location": "",
+   "source_id": "cfma",
+   "recurring": false
+  },
+  {
+   "org": "CFMA",
+   "title": "Captives Webinar - Construction Financial Management Association",
+   "start": "2027-01-14T07:30:00-05:00",
+   "end": null,
+   "all_day": false,
+   "url": "https://tampabay.cfma.org/events/details/captives-webinar-5119",
+   "location": "",
+   "source_id": "cfma",
+   "recurring": false
+  },
+  {
+   "org": "CFMA",
+   "title": "Coffee Connections - Construction Financial Management Association",
+   "start": "2027-01-14T08:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "url": "https://tampabay.cfma.org/events/details/coffee-connections-5128",
+   "location": "",
+   "source_id": "cfma",
+   "recurring": false
+  },
+  {
+   "org": "CFMA",
+   "title": "Knoxville Chamber Visit - Construction Financial Management Association",
+   "start": "2027-01-14T11:30:00-05:00",
+   "end": null,
+   "all_day": false,
+   "url": "https://tampabay.cfma.org/events/details/knoxville-chamber-visit-5221",
    "location": "",
    "source_id": "cfma",
    "recurring": false

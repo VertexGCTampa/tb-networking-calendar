@@ -1,5 +1,5 @@
 {
- "saved": "2027-01-01T18:12:30.885803+00:00",
+ "saved": "2027-01-02T16:54:43.947028+00:00",
  "events": [
   {
    "org": "CREW",
@@ -229,17 +229,6 @@
    "all_day": false,
    "url": "https://cart2.crewnetwork.org/special-pages/event-registration?eventId=8f3486fc-b00f-49f0-975e-50f7c50c5715",
    "location": "Mitchell Business Park, 10402 Concord Drive, Trinity",
-   "source_id": "crew",
-   "recurring": false
-  },
-  {
-   "org": "CREW",
-   "title": "Executive Council Annual Holiday Happy Hour",
-   "start": "2026-12-02T16:00:00-05:00",
-   "end": "2026-12-02T19:00:00-05:00",
-   "all_day": false,
-   "url": "https://cart2.crewnetwork.org/special-pages/event-registration?eventId=07ce4dea-951c-4e3a-939d-4e6eab7ded1a",
-   "location": "Maru Rooftop Nikkei, 2909 W Bay to Bay, Suite A-600, Tampa",
    "source_id": "crew",
    "recurring": false
   },
